@@ -1,6 +1,6 @@
 # Project: Number to Text Converter
 
-![Converter Image](images/converter.png)
+![Converter Image](image.png)
 
 ## Prepared By:
 **Adylgazieva Jarkynai** -- Group: _[SCA-25B]_
@@ -21,11 +21,11 @@
 
 ### Presentation Link
 
-Click [here](https://docs.google.com/presentation/d/your-link-here) to open my presentation.
+Click [here](https://drive.google.com/file/d/1-XLCyypwGd7MWYWbE5d4g9oqP8deksRN/view?usp=sharing) to open my presentation.
 
 ### Video Link
 
-Click [here](https://youtube.com/watch?v=your-video-id) to watch the demo video.
+Click [here](https://youtu.be/e4SSOL-f10A?si=xguh74opcbh9H8lF) to watch the demo video.
 
 ---
 

@@ -9,13 +9,13 @@
 
 ## Contents
 
--- [Presentation](#presentation-link)
--- [Video](#video-link)
--- [Description](#description)
--- [Algorithms](#algorithms)
--- [Screenshots](#screenshots)
--- [Tests](#tests)
--- [Conclusion](#conclusion)
+- [Presentation](#presentation-link)
+- [Video](#video-link)
+- [Description](#description)
+- [Algorithms](#algorithms)
+- [Screenshots](#screenshots)
+- [Tests](#tests)
+- [Conclusion](#conclusion)
 
 ---
 

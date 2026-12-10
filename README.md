@@ -1,10 +1,9 @@
-```markdown
 # Project: Number to Text Converter
 
 ![Converter Image](image.png)
 
 ## Prepared By:
-**Adylgazieva Jarkynai** — Group: _[SCA-25B]_
+**Adylgazieva Jarkynai** -- Group: _[SCA-25B]_
 
 ---
 
@@ -35,18 +34,18 @@ Click [here](https://youtu.be/e4SSOL-f10A?si=xguh74opcbh9H8lF) to watch the demo
 This **project** is about converting numbers to English words.
 
 This program is written with
-> Java.
+>Java.
 
 The **NumberToTextConverter** is a console application that reads numeric values from an input file and writes their English word representation to an output file. The main goal of the project is to demonstrate how strings, characters, loops, arrays, and file input/output work together in a real Java program.
 
 The program supports the following types of input:
 
-- positive integers, including zero
-- negative integers with the `minus` prefix
-- decimal fractions such as `42.5`
-- mixed lines that contain both ordinary words and numbers, for example `I have 42 apples`
-- numbers with leading zeros such as `007` or `000123`
-- values up to twelve digits, which covers the `billion` scale
+-- positive integers, including zero
+-- negative integers with the `minus` prefix
+-- decimal fractions such as `42.5`
+-- mixed lines that contain both ordinary words and numbers, for example `I have 42 apples`
+-- numbers with leading zeros such as `007` or `000123`
+-- values up to twelve digits, which covers the `billion` scale
 
 A few examples of how the program works:
 
@@ -68,21 +67,21 @@ The whole program is contained in one class called `NumberToTextConverter`. It i
 The general flow of the program looks like this:
 
 ```
-input.txt → main() → processLine() → convertMixedLine() / convertNumericToken()
+input.txt -- main() -- processLine() -- convertMixedLine() / convertNumericToken()
                                                 |
-                                     convertNumberToWords() → convertPositive()
+                                     convertNumberToWords() -- convertPositive()
                                                 |
-                                     convertBelowThousand() → convertBelowHundred()
+                                     convertBelowThousand() -- convertBelowHundred()
                                                 |
                                             output.txt
 ```
 
 The class uses four lookup arrays to map numbers to English words:
 
-- `DIGITS` stores words for digits from zero to nine
-- `TEENS` stores words for numbers from ten to nineteen
-- `TENS` stores words for tens such as twenty, thirty, and so on
-- `SCALES` stores the scale names: thousand, million, billion
+-- `DIGITS` stores words for digits from zero to nine
+-- `TEENS` stores words for numbers from ten to nineteen
+-- `TENS` stores words for tens such as twenty, thirty, and so on
+-- `SCALES` stores the scale names: thousand, million, billion
 
 The program does not use collections or external libraries. It relies only on `String`, `char`, arrays, loops, and the `Scanner` and `PrintWriter` classes for file input and output. This keeps the code simple and close to the material covered in the lectures.
 
@@ -125,19 +124,19 @@ The time complexity of integer conversion is **O(d)**, where `d` is the number o
 
 ## Screenshots
 
-### Screenshot 1 — `input.txt` with 20 test cases
+### Screenshot 1 -- `input.txt` with 20 test cases
 
 ![Input file](images/input.png)
 
 This screenshot shows the input file that contains twenty different test cases, starting from simple numbers and ending with edge cases such as leading zeros and the maximum allowed number of digits.
 
-### Screenshot 2 — `output.txt` with converted words
+### Screenshot 2 -- `output.txt` with converted words
 
 ![Output file](images/output.png)
 
 This screenshot shows the output file that is generated automatically by the program after reading the input file. Each line of input corresponds to exactly one line of output.
 
-### Screenshot 3 — Project structure in IntelliJ IDEA
+### Screenshot 3 -- Project structure in IntelliJ IDEA
 
 ![Project structure](images/structure.png)
 
@@ -151,28 +150,28 @@ The project includes **20 test cases** saved in `input.txt` and `output.txt`. Th
 
 | # | Input | Output | Type |
 |---|-------|--------|------|
-| 1 | `0` | `zero` | Edge — zero |
-| 2 | `5` | `five` | Normal — one digit |
-| 3 | `10` | `ten` | Normal — first teen |
-| 4 | `20` | `twenty` | Normal — round ten |
-| 5 | `21` | `twenty-one` | Normal — hyphen |
-| 6 | `99` | `ninety-nine` | Normal — max below 100 |
-| 7 | `100` | `one hundred` | Edge — exact hundred |
-| 8 | `999` | `nine hundred ninety-nine` | Normal — max below 1000 |
-| 9 | `1000` | `one thousand` | Normal — first scale |
-| 10 | `1000000` | `one million` | Normal — million |
-| 11 | `42.5` | `forty-two point five` | Normal — decimal |
-| 12 | `-17` | `minus seventeen` | Edge — negative |
-| 13 | `-3.14` | `minus three point one four` | Edge — negative decimal |
-| 14 | `I have 42 apples` | `I have forty-two apples` | Normal — mixed line |
-| 15 | `007` | `seven` | Edge — leading zeros |
-| 16 | `000123` | `one hundred twenty-three` | Edge — many leading zeros |
-| 17 | `0000` | `zero` | Edge — all zeros |
-| 18 | `0.5` | `zero point five` | Edge — zero whole part |
-| 19 | `00.5` | `zero point five` | Edge — leading zeros plus decimal |
-| 20 | `999999999999` | `nine hundred ninety-nine billion nine hundred ninety-nine million nine hundred ninety-nine thousand nine hundred ninety-nine` | Edge — max 12 digits |
+| 1 | `0` | `zero` | Edge -- zero |
+| 2 | `5` | `five` | Normal -- one digit |
+| 3 | `10` | `ten` | Normal -- first teen |
+| 4 | `20` | `twenty` | Normal -- round ten |
+| 5 | `21` | `twenty-one` | Normal -- hyphen |
+| 6 | `99` | `ninety-nine` | Normal -- max below 100 |
+| 7 | `100` | `one hundred` | Edge -- exact hundred |
+| 8 | `999` | `nine hundred ninety-nine` | Normal -- max below 1000 |
+| 9 | `1000` | `one thousand` | Normal -- first scale |
+| 10 | `1000000` | `one million` | Normal -- million |
+| 11 | `42.5` | `forty-two point five` | Normal -- decimal |
+| 12 | `-17` | `minus seventeen` | Edge -- negative |
+| 13 | `-3.14` | `minus three point one four` | Edge -- negative decimal |
+| 14 | `I have 42 apples` | `I have forty-two apples` | Normal -- mixed line |
+| 15 | `007` | `seven` | Edge -- leading zeros |
+| 16 | `000123` | `one hundred twenty-three` | Edge -- many leading zeros |
+| 17 | `0000` | `zero` | Edge -- all zeros |
+| 18 | `0.5` | `zero point five` | Edge -- zero whole part |
+| 19 | `00.5` | `zero point five` | Edge -- leading zeros plus decimal |
+| 20 | `999999999999` | `nine hundred ninety-nine billion nine hundred ninety-nine million nine hundred ninety-nine thousand nine hundred ninety-nine` | Edge -- max 12 digits |
 
-Each test can be run separately. To run a specific test, open **Run → Edit Configurations** in IntelliJ IDEA and pass the test file names as program arguments:
+Each test can be run separately. To run a specific test, open **Run -- Edit Configurations** in IntelliJ IDEA and pass the test file names as program arguments:
 
 ```
 tests/test01_input.txt tests/test01_output.txt
@@ -198,13 +197,13 @@ Finally, I understood why using `long` instead of `int` matters when working wit
 
 In the future, this project could be improved in several ways:
 
-- add support for **ordinal numbers** such as `first`, `second`, and `twenty-third`
-- add a **currency mode** that outputs `one hundred twenty-three dollars and forty-five cents`
-- support **languages other than English** by replacing the word arrays
-- add **JUnit tests** for automated verification of every method
-- replace string concatenation with `StringBuilder` in places where performance matters
+-- add support for **ordinal numbers** such as `first`, `second`, and `twenty-third`
+-- add a **currency mode** that outputs `one hundred twenty-three dollars and forty-five cents`
+-- support **languages other than English** by replacing the word arrays
+-- add **JUnit tests** for automated verification of every method
+-- replace string concatenation with `StringBuilder` in places where performance matters
 
-Overall, this project helped me understand how a relatively simple idea — converting numbers to words — can be implemented in a clean, structured, and testable way.
+Overall, this project helped me understand how a relatively simple idea -- converting numbers to words -- can be implemented in a clean, structured, and testable way.
 
 ---
 
@@ -218,5 +217,4 @@ Alternatively, pass the file names as program arguments:
 
 ```
 java NumberToTextConverter tests/test01_input.txt tests/test01_output.txt
-```
 ```

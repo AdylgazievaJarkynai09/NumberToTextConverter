@@ -125,21 +125,21 @@ The time complexity of integer conversion is **O(d)**, where `d` is the number o
 
 ## Screenshots
 
-### Screenshot 1: `input.txt` with 20 test cases
+### Screenshot 1 (Example): `input.txt` file:
 
-![Input file](images/input.png)
+![Input file](input.png)
 
 This screenshot shows the input file that contains twenty different test cases, starting from simple numbers and ending with edge cases such as leading zeros and the maximum allowed number of digits.
 
 ### Screenshot 2: `output.txt` with converted words
 
-![Output file](images/output.png)
+![Output file](output.png)
 
 This screenshot shows the output file that is generated automatically by the program after reading the input file. Each line of input corresponds to exactly one line of output.
 
 ### Screenshot 3: Project structure in IntelliJ IDEA
 
-![Project structure](images/structure.png)
+![Project structure](structure.png)
 
 This screenshot shows how the project is organized in IntelliJ IDEA. The `input.txt` file is located in the project root, next to the `src` folder, so that the program can find it when it starts.
 
